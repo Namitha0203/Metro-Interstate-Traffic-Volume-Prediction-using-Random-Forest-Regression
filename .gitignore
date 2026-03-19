@@ -1,0 +1,6 @@
+rf_model.pkl
+scaler.pkl
+feature_columns.pkl
+__pycache__/
+*.pyc
+Metro_Interstate_Traffic_Volume.csv
